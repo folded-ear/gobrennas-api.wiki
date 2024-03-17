@@ -1,5 +1,7 @@
-# Your face is GoBrennas!
+# Go, Brennas, Go!
 
+> Your _face_ is food software!
+ 
 This is our half-assed attempt to provide some documentation and get organized with our personal recipe planning, cooking and shopping software. We have a lot of ideas, high-standards and not a lot of time what with the working full time on other people's software for a living.
 
 But! Below you will find links to pages that describe the functionality (and planned functionality) for GoBrennas software. This is a work in progress as a way to document user interactions, workflow for any given task, requirements and ideas we have about what the software does and how we want it to work in the future.
