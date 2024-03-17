@@ -1,3 +1,5 @@
+> Your _face_ is food software!
+
 **Home page and Library**
 	The home page needs more customization and more usefulness than just the search. Ideas are:
 	- the favorites have to be set apart visually
