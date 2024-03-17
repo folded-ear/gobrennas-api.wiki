@@ -4,9 +4,7 @@
 	The home page needs more customization and more usefulness than just the search. Ideas are:
 	- the favorites have to be set apart visually
 	- a section for recently cooked items
-	- looking at previous plans [something](Home)
-
-- [[Home]]
+	- looking at previous plans
 
 **Recipe Search**
 - Being able to search for partial recipe names
