@@ -1,17 +1,3 @@
-**Home page and Library**
-	The home page needs more customization and more usefulness than just the search. Ideas are:
-	- the favorites have to be set apart visually
-	- a section for recently cooked items
-	- looking at previous plans and their ratings
-
-**Recipe Search**
-- Being able to search for partial recipe names
-- Keep a recipe search with "back button" or whatever
-- Continuously refined search - surfacing data to the user about
-- sorting?
-- search is a little rough -- needs a deep dive
-- clearing search results is a little hard
-
 # Your face is GoBrennas!
 
 This is our half-assed attempt to provide some documentation and get organized with our personal recipe planning, cooking and shopping software. We have a lot of ideas, high-standards and not a lot of time what with the working full time on other people's software for a living.
