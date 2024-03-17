@@ -1,4 +1,4 @@
-# Go, Brennas, Go!
+# Go, Brenna's, Go!
 
 > Your _face_ is food software!
  
