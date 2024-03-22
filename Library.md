@@ -1,7 +1,6 @@
 # Library and Library Search
 
 ## User Stories
-* As a user, I want to be able to search for a recipe when I can only remember part of the title, so I can find things I don't remember that well.
 * As a user, I want to view the details of a recipe without losing my search results in order to not have to re-search for things.
 
 ## Notes / Pain Points
