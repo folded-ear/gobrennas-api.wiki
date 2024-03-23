@@ -1,5 +1,7 @@
 # Pantry and Pantry Management
 
+> Some ideas around [user-specific pantry items](UserPantryItems)...
+
 ## User Stories
 * As a user, I want to fix duplicates or errors in my pantry items collection to have better recipe results.
 * As a user, I want to see what recipes are available given the pantry items I want to cook with.
