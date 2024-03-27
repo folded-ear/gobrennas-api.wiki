@@ -1,16 +1,29 @@
 # User Pantry Items
 
+Initially, the idea was to move towards shared pantry items. It's now morphed to include nutrients (specifically
+Calories) per item to compute recipe (and then plan) values.
+
 ## First
 
 * add optional plural name to data model; missing means "add an 's'"
 * add alias collection to data model w/ unique key
     * name and plural name should be aliases, for one-stop query-by-name, but filtered out when showing the aliases to a
       human
-* add flag for "stocked" items, which should always be auto-acquired when planned (e.g., water)
-* update `IngredientService`'s querying to use the aliases
-    * still need recipes-by-name, of course
+* add flag for "stocked_staple" items, which should always be auto-acquired when planned (e.g., water)
+* add an `fdcId` (point-in-time datapoint id), `ndbNumber` (foundation), and/or `gtinUpc` (branded) to eventually ref
+  FoodData Central (https://fdc.nal.usda.gov/)
+* add per-pantry-item unit conversions between volume/mass/etc
+    * 1 c celery is XXX grams
+    * share/reuse across classes of related items in some form or another?
+* add per-pantry-item unit conversions for units that are specific to the item
+    * 1 rib celery is YYY grams
+    * 1 each is ZZZ UUU
+* add per-pantry-item nutrient info
+    * which nutrient
+    * how much of it (quantity/unit)
+    * per (quantity/unit)
 * GraphQL queries/mutations for administration (developer-only)
-    * list of items
+    * list of items (relay?!)
         * filter by name/alias/label
         * order by name, use count, first use
         * client or server?
@@ -18,9 +31,12 @@
         * old names should be auto-added to aliases
     * add/remove aliases
     * add/remove labels
+    * add/remove unit conversions (both types?)
     * combine items
         * restate all recipes
         * combine alias collections
+        * unit collections?
+            * what if they are inconsistent?!
 * admin UI (developer-only)
     * it only need _work_, not be good
 
@@ -29,6 +45,9 @@
 * clean up pantry items
 * use a "seed item" label in the admin to identify pantry items which will be part of the seed items
 * create a seed user, in some fashion we can impersonate-ish
+* add unique key to pantry item aliases
+* update `IngredientService`'s querying to use the aliases
+    * still need recipes-by-name, of course
 
 ## Later
 
@@ -47,4 +66,5 @@ This part is still fairly nebulous...
 
 ## Finally
 
-* user's first use of item known to another user should suggest copying aliases/labels
+* user's first use of item known to another user should suggest copying "stuff"
+* promote user stuff to shared/seed
