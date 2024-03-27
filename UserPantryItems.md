@@ -10,7 +10,7 @@ Calories) per item to compute recipe (and then plan) values.
     * name and plural name should be aliases, for one-stop query-by-name, but filtered out when showing the aliases to a
       human
 * add flag for "stocked_staple" items, which should always be auto-acquired when planned (e.g., water)
-* add an `fdcId` (point-in-time datapoint id), `ndbNumber` (foundation), and/or `gtinUpc` (branded) to eventually ref
+* add an `fdcId` (point-in-time datapoint id) plus `ndbNumber` (foundation) and `gtinUpc` (branded) to eventually ref
   FoodData Central (https://fdc.nal.usda.gov/)
 * add per-pantry-item unit conversions between volume/mass/etc
     * 1 c celery is XXX grams
