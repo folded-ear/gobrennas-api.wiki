@@ -12,3 +12,5 @@
     - Clear or save
 - Visual design of each row in the plan needs help. It might be mitigated by a calendar view? Because working with cards might be easier
 - Set default view but you can see the other view
+- If the software knows that you are missing an ingredient then put up a banner or something to indicate in the cook view that you acknowledge that you are starting without all the ingredients.
+- Put a "I am cooking this" button at the top of the cook this view to record when you are cooking it (maybe)
