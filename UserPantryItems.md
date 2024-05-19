@@ -5,8 +5,8 @@ Calories) per item to compute recipe (and then plan) values.
 
 ## First
 
-* add optional plural name to data model; missing means "add an 's'"
-* add alias collection to data model w/ unique key
+* WON'T DO - add optional plural name to data model; missing means "add an 's'"
+* DONE - add synonoym collection to data model w/ unique key
     * name and plural name should be aliases, for one-stop query-by-name, but filtered out when showing the aliases to a
       human
 * add flag for "stocked_staple" items, which should always be auto-acquired when planned (e.g., water)
@@ -23,21 +23,21 @@ Calories) per item to compute recipe (and then plan) values.
     * how much of it (quantity/unit)
     * per (quantity/unit)
 * GraphQL queries/mutations for administration (developer-only)
-    * list of items (relay?!)
-        * filter by name/alias/label
-        * order by name, use count, first use
-        * client or server?
-    * set name/plural name
-        * old names should be auto-added to aliases
-    * add/remove aliases
-    * add/remove labels
+    * DONE - list of items (relay?!)
+        * DONE - filter by name/alias/label
+        * DONE - order by name, use count, first use
+        * DONE - client ~~or server?~~
+    * DONE - set name ~~/plural name~~
+        * DONE - old names should be auto-added to aliases
+    * DONE - add/remove aliases
+    * DONE - add/remove labels
     * add/remove unit conversions (both types?)
-    * combine items
-        * restate all recipes
-        * combine alias collections
+    * PARTIAL - combine items
+        * DONE - restate all recipes
+        * DONE - combine alias collections
         * unit collections?
             * what if they are inconsistent?!
-* admin UI (developer-only)
+* DONE - admin UI (developer-only)
     * it only need _work_, not be good
 
 ## Then
